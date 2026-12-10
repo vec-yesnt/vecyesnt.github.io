@@ -1,0 +1,40 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>Vec (VecYesnt) – Indie Game Developer</title>
+  <meta name="description" content="Vec (VecYesnt) is an indie game developer specializing in programming, 2D pixel art, and video editing. Discord: vecyesnt.">
+  
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@type": "Person",
+    "name": "Vec",
+    "alternateName": "VecYesnt",
+    "jobTitle": "Indie Game Developer",
+    "description": "Vec (VecYesnt) is an independent game developer specializing in programming, 2D pixel art, and video editing. Contact on Discord: vecyesnt.",
+    "url": "https://github.io",
+    "sameAs": [
+      "https://carrd.co",
+      "https://itch.io"
+    ],
+    "knowsAbout": [
+      "Game Development",
+      "Pixel Art",
+      "2D Art",
+      "Programming",
+      "Video Editing"
+    ]
+  }
+  </script>
+</head>
+<body>
+  <h1>Vec (VecYesnt) – Indie Game Developer</h1>
+  <p>I am an independent game developer specializing in Programming, 2D Pixel Art, and Video Editing.</p>
+  <p><strong>Discord:</strong> vecyesnt</p>
+  <ul>
+    <li><a href="https://carrd.co">View My Full Art & Game Portfolio (Carrd)</a></li>
+    <li><a href="https://itch.io">Play My Games on itch.io</a></li>
+  </ul>
+</body>
+</html>
